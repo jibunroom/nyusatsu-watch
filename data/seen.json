@@ -704,7 +704,8 @@
   "https://www.pref.okinawa.lg.jp/shigoto/nyusatsukeiyaku/1015342/1025082/1038049/1042306.html",
   "https://www.pref.okinawa.lg.jp/kurashikankyo/kankyo/1004831/1042265.html",
   "https://www.pref.okinawa.lg.jp/kyoiku/shogaifukushi/1007022/1018749/1042293.html",
-  "https://www.pref.okinawa.lg.jp/shigoto/kenkyu/1011573/1022705/seika/r8.html"
+  "https://www.pref.okinawa.lg.jp/shigoto/kenkyu/1011573/1022705/seika/r8.html",
+  "https://www.pref.okinawa.lg.jp/kyoiku/edu/1000010/1041857/1042312.html"
  ],
  "那覇市": [
   "https://www.city.naha.okinawa.jp/fukusi/shakaifukushi/1003447/1011985.html",
@@ -1302,7 +1303,15 @@
   "https://www.city.naha.okinawa.jp/business/touroku/1003701/1010948/1013362.html",
   "https://www.city.naha.okinawa.jp/water/business/1006958/1006959/1007817/1013325.html",
   "https://www.city.naha.okinawa.jp/admin/saiyou/1004496/1008621/1009257/1013352.html",
-  "https://www.city.naha.okinawa.jp/kurasitetuduki/heiwa/1002663/1002689/1002690/1013299.html"
+  "https://www.city.naha.okinawa.jp/kurasitetuduki/heiwa/1002663/1002689/1002690/1013299.html",
+  "https://www.city.naha.okinawa.jp/admin/kokai/1004322/1011463/1013379.html",
+  "https://www.city.naha.okinawa.jp/child/school/1002821/1013339.html",
+  "https://www.city.naha.okinawa.jp/kurasitetuduki/kankyou/1001997/1002000.html",
+  "https://www.city.naha.okinawa.jp/business/touroku/1003701/1010948/1013378.html",
+  "https://www.city.naha.okinawa.jp/business/touroku/1003701/1010948/1013377.html",
+  "https://www.city.naha.okinawa.jp/kurasitetuduki/sankaku-kyoudou/1002706/1004745/1004766/1004774/1013356.html",
+  "https://www.city.naha.okinawa.jp/lib/n-siryouannai/1006715/1009599/1013376.html",
+  "https://www.city.naha.okinawa.jp/admin/plans/1012256/1012202.html"
  ],
  "宜野湾市": [
   "https://www.city.ginowan.lg.jp/soshiki/kodomo/3/sukoyakaoyako/6/20597.html",
@@ -1528,7 +1537,8 @@
   "https://www.city.ginowan.lg.jp/soshiki/keizai/4/1/mainanbakanren/osiraseitiran/21069.html",
   "https://www.city.ginowan.lg.jp/soshiki/keizai/3/3/2/sienjouhou_1/1855.html",
   "https://www.city.ginowan.lg.jp/soshiki/keizai/shiminkyodo/1/1/1/21006.html",
-  "https://www.city.ginowan.lg.jp/soshiki/kyoiku/1/1/ibenntojyouhou/21054.html"
+  "https://www.city.ginowan.lg.jp/soshiki/kyoiku/1/1/ibenntojyouhou/21054.html",
+  "https://www.city.ginowan.lg.jp/soshiki/kenko/2/1/1/2/21042.html"
  ],
  "沖縄市": [
   "https://www.city.okinawa.okinawa.jp/k027/p00003.html",
@@ -1752,7 +1762,8 @@
   "https://www.city.okinawa.okinawa.jp/k024/contents/p00045.html",
   "https://www.city.okinawa.okinawa.jp/k017/kurashi/gomi/gomi5.html",
   "https://www.city.okinawa.okinawa.jp/k042/contents/p00027.html",
-  "https://www.city.okinawa.okinawa.jp/k035-001/contents/p00041.html"
+  "https://www.city.okinawa.okinawa.jp/k035-001/contents/p00041.html",
+  "https://www.city.okinawa.okinawa.jp/k016/contents/chui.html"
  ],
  "浦添市": [
   "https://www.city.urasoe.lg.jp/doc/2025071600025/",
@@ -2211,7 +2222,14 @@
   "https://www.city.urasoe.lg.jp/doc/62c3a309925c280d837d8b0e/",
   "https://www.city.urasoe.lg.jp/doc/2026103000035/",
   "https://www.city.urasoe.lg.jp/doc/2026103000011/",
-  "https://www.city.urasoe.lg.jp/doc/2026120100145/"
+  "https://www.city.urasoe.lg.jp/doc/2026120100145/",
+  "https://www.city.urasoe.lg.jp/doc/6466fdb61f4f483a861996b0/",
+  "https://www.city.urasoe.lg.jp/doc/2026112700025/",
+  "https://www.city.urasoe.lg.jp/doc/60e2aab8fd0cbe0821fb7efd/",
+  "https://www.city.urasoe.lg.jp/doc/2026120300026/",
+  "https://www.city.urasoe.lg.jp/doc/2026120200043/",
+  "https://www.city.urasoe.lg.jp/doc/2026091100090/",
+  "https://www.city.urasoe.lg.jp/doc/2026120200036/"
  ],
  "名護市": [
   "https://www.city.nago.okinawa.jp/articles/2026073100018/",
@@ -2442,7 +2460,9 @@
   "https://www.city.nago.okinawa.jp/articles/2026120200029/",
   "https://www.city.nago.okinawa.jp/articles/2026120100046/",
   "https://www.city.nago.okinawa.jp/articles/2026120100053/",
-  "https://www.city.nago.okinawa.jp/articles/2026120100039/"
+  "https://www.city.nago.okinawa.jp/articles/2026120100039/",
+  "https://www.city.nago.okinawa.jp/articles/2026120300026/",
+  "https://www.city.nago.okinawa.jp/articles/2026113000025/"
  ],
  "糸満市": [
   "https://www.city.itoman.lg.jp/site/kosodate/20022.html",
@@ -2923,7 +2943,9 @@
   "https://www.city.itoman.lg.jp/soshiki/21/41060.html",
   "https://www.city.itoman.lg.jp/soshiki/30/15976.html",
   "https://www.city.itoman.lg.jp/soshiki/21/41181.html",
-  "https://www.city.itoman.lg.jp/soshiki/30/19309.html"
+  "https://www.city.itoman.lg.jp/soshiki/30/19309.html",
+  "https://www.city.itoman.lg.jp/soshiki/2/41217.html",
+  "https://www.city.itoman.lg.jp/site/site1/41206.html"
  ],
  "豊見城市": [
   "https://www.city.tomigusuku.lg.jp/soshiki/3/1017/gyomuannai/1/2/9851.html",
@@ -3049,7 +3071,8 @@
   "https://www.city.tomigusuku.lg.jp/soshiki/15/1003/gyomuannai/3/1/2/6002.html",
   "https://www.city.tomigusuku.lg.jp/soshiki/8/1035/gyomuannai/3/4/10354.html",
   "https://www.city.tomigusuku.lg.jp/soshiki/1/1005/boshu/1/10407.html",
-  "https://www.city.tomigusuku.lg.jp/soshiki/5/1022/6169.html"
+  "https://www.city.tomigusuku.lg.jp/soshiki/5/1022/6169.html",
+  "https://www.city.tomigusuku.lg.jp/soshiki/5/1022/gyomuannai/4/1/rokujisangyou/10420.html"
  ],
  "うるま市": [
   "https://www.city.uruma.lg.jp/6001004000/contents/p000076.html",
@@ -3249,7 +3272,8 @@
   "https://www.city.uruma.lg.jp/1009001000/contents/p000062.html",
   "https://www.city.uruma.lg.jp/1006004000/contents/p000029.html",
   "https://www.city.uruma.lg.jp/1006002000/contents/influenza2026.html",
-  "https://www.city.uruma.lg.jp/1006002000/contents/p080909.html"
+  "https://www.city.uruma.lg.jp/1006002000/contents/p080909.html",
+  "https://www.city.uruma.lg.jp/6001004000/contents/p000101.html"
  ],
  "国頭村": [
   "https://www.vill.kunigami.okinawa.jp/i_kyouiku/%e5%ad%90%e8%82%b2%e3%81%a6%e6%94%af%e6%8f%b4%e3%82%bb%e3%83%b3%e3%82%bf%e3%83%bc%e3%80%8c%e3%82%86%e3%81%a3%e3%81%8f%e3%81%84%e3%81%aa%e3%80%8d%e3%82%88%e3%82%8a8%e6%9c%88%e3%81%ae%e3%81%8a-4/",
@@ -3389,7 +3413,8 @@
   "https://www.vill.kunigami.okinawa.jp/songikai/%e4%bb%a4%e5%92%8c%ef%bc%98%e5%b9%b4%e7%ac%ac%ef%bc%96%e5%9b%9e%e3%80%80%e5%9b%bd%e9%a0%ad%e6%9d%91%e8%ad%b0%e4%bc%9a%ef%bc%88%ef%bc%91%ef%bc%91%e6%9c%88%ef%bc%89%e8%87%a8%e6%99%82%e4%bc%9a%e3%81%ae/",
   "https://www.vill.kunigami.okinawa.jp/k_kikaku/%e4%bb%a4%e5%92%8c8%e5%b9%b4%e5%ba%a6%ef%bc%88%e7%ac%ac1%e5%9b%9e%ef%bc%89-%e5%9b%bd%e9%a0%ad%e6%9d%91%e7%89%b9%e7%94%a3%e5%93%81%e3%82%b3%e3%83%b3%e3%83%86%e3%82%b9%e3%83%88-%e5%87%ba%e5%93%81/",
   "https://www.vill.kunigami.okinawa.jp/k_soumu/%e4%bb%a4%e5%92%8c%ef%bc%99%e5%b9%b4%e5%9b%bd%e9%a0%ad%e6%9d%91%e6%96%b0%e6%98%a5%e5%b9%b4%e5%a7%8b%e4%bc%9a%e3%81%ae%e9%96%8b%e5%82%ac%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%88%e3%81%94%e6%a1%88/",
-  "https://www.vill.kunigami.okinawa.jp/songikai/%e4%bb%a4%e5%92%8c%ef%bc%98%e5%b9%b4%e7%ac%ac%ef%bc%97%e5%9b%9e%ef%bc%88%ef%bc%91%ef%bc%92%e6%9c%88%ef%bc%89%e5%9b%bd%e9%a0%ad%e6%9d%91%e8%ad%b0%e4%bc%9a%e5%ae%9a%e4%be%8b%e4%bc%9a%e5%82%8d%e8%81%b4/"
+  "https://www.vill.kunigami.okinawa.jp/songikai/%e4%bb%a4%e5%92%8c%ef%bc%98%e5%b9%b4%e7%ac%ac%ef%bc%97%e5%9b%9e%ef%bc%88%ef%bc%91%ef%bc%92%e6%9c%88%ef%bc%89%e5%9b%bd%e9%a0%ad%e6%9d%91%e8%ad%b0%e4%bc%9a%e5%ae%9a%e4%be%8b%e4%bc%9a%e5%82%8d%e8%81%b4/",
+  "https://www.vill.kunigami.okinawa.jp/i_kyouiku/%e5%ad%90%e8%82%b2%e3%81%a6%e6%94%af%e6%8f%b4%e3%82%bb%e3%83%b3%e3%82%bf%e3%83%bc%e3%80%8c%e3%82%86%e3%81%a3%e3%81%8f%e3%81%84%e3%81%aa%e3%80%8d%e3%82%88%e3%82%8a12%e6%9c%88%e3%81%ae%e3%81%8a-4/"
  ],
  "大宜味村": [
   "https://www.vill.ogimi.okinawa.jp/shigoto_sangyo/nyusatsu_keiyaku/nyusatsu/1567.html",
@@ -3461,7 +3486,8 @@
   "https://www.vill.ogimi.okinawa.jp/soshiki/somu/gyomu/anzen_anshin/bosai/1665.html",
   "https://www.vill.ogimi.okinawa.jp/soshiki/kyoiku_iinkai/gyomu/kyoiku_iinkai/geinoubunka/1668.html",
   "https://www.vill.ogimi.okinawa.jp/soshiki/kikaku_kanko/gyomu/koho/1647.html",
-  "https://www.vill.ogimi.okinawa.jp/soshiki/somu/gyomu/nyusatsu_keiyaku/1670.html"
+  "https://www.vill.ogimi.okinawa.jp/soshiki/somu/gyomu/nyusatsu_keiyaku/1670.html",
+  "https://www.vill.ogimi.okinawa.jp/soshiki/nourinsuisanka/gyomu/nogyo_ringyo_suisan/nogyo/1672.html"
  ],
  "東村": [
   "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/fukushihokenka/2/higashi_hoiku/355.html",
@@ -3587,7 +3613,8 @@
   "https://www.town.motobu.okinawa.jp/doc/2026112000026/",
   "https://www.town.motobu.okinawa.jp/doc/2026112400017/",
   "https://www.town.motobu.okinawa.jp/doc/2026112700025/",
-  "https://www.town.motobu.okinawa.jp/doc/2026120100015/"
+  "https://www.town.motobu.okinawa.jp/doc/2026120100015/",
+  "https://www.town.motobu.okinawa.jp/doc/2026120300019/"
  ],
  "金武町": [
   "https://www.town.kin.okinawa.jp/soshiki/nogyoiinkai/nougyou050101/2366.html",
@@ -3834,7 +3861,8 @@
   "https://www.town.kadena.okinawa.jp/info/n9184.html",
   "https://www.town.kadena.okinawa.jp/info/n9192.html",
   "https://www.town.kadena.okinawa.jp/events/eve9195.html",
-  "https://www.town.kadena.okinawa.jp/info/n9193.html"
+  "https://www.town.kadena.okinawa.jp/info/n9193.html",
+  "https://www.town.kadena.okinawa.jp/info/n9194.html"
  ],
  "北谷町": [
   "https://www.chatan.jp/kenko_fukushi/kenko/yobo_iryo/sumatodiet.html",
@@ -4073,7 +4101,9 @@
   "https://www.chatan.jp/kenko_fukushi/kenko/oshirase/kenko20260402kenketu.html",
   "https://www.chatan.jp/choseijoho/sangyo/ms.html",
   "https://www.chatan.jp/choseijoho/nyusatu/r9_10teikishinsa.html",
-  "https://www.chatan.jp/seikatsuguide/bochi_kaso/r8arakawaboti2ji.html"
+  "https://www.chatan.jp/seikatsuguide/bochi_kaso/r8arakawaboti2ji.html",
+  "https://www.chatan.jp/seikatsuguide/communitybus/demand_c-bus/chosei20261202.html",
+  "https://www.chatan.jp/kosodate/kyouiku/syakaikyouiku/chikukouminkan202612.html"
  ],
  "北中城村": [
   "https://www.vill.kitanakagusuku.lg.jp/kakuka/kikaku/chiiki/chiiki/787.html",
@@ -4399,7 +4429,9 @@
   "https://www.town.nishihara.okinawa.jp/soshiki/8/16870.html",
   "https://www.town.nishihara.okinawa.jp/soshiki/17/16990.html",
   "https://www.town.nishihara.okinawa.jp/site/kouhou/17027.html",
-  "https://www.town.nishihara.okinawa.jp/soshiki/9/16724.html"
+  "https://www.town.nishihara.okinawa.jp/soshiki/9/16724.html",
+  "https://www.town.nishihara.okinawa.jp/soshiki/2/17046.html",
+  "https://www.town.nishihara.okinawa.jp/soshiki/8/17043.html"
  ],
  "与那原町": [
   "https://www.town.yonabaru.okinawa.jp/soshiki/14/9743.html",
@@ -4795,6 +4827,8 @@
   "https://www.town.yaese.lg.jp/docs/2026112600035/",
   "https://www.town.yaese.lg.jp/docs/2026111800023/",
   "https://www.town.yaese.lg.jp/docs/2026111700026/",
-  "https://www.town.yaese.lg.jp/docs/2026120100015/"
+  "https://www.town.yaese.lg.jp/docs/2026120100015/",
+  "https://www.town.yaese.lg.jp/docs/2026120100039/",
+  "https://www.town.yaese.lg.jp/docs/2026120300033/"
  ]
 }
