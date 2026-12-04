@@ -10852,5 +10852,36 @@
   "judge_failed": true,
   "verdict": {},
   "judged_at": "2026-12-03T22:17+09:00"
+ },
+ {
+  "id": "s1",
+  "source": "沖縄県",
+  "title": "令和8年度離島町村等業務効率化支援事業業務委託に係る企画提案公募",
+  "url": "https://www.pref.okinawa.lg.jp/shigoto/nyusatsukeiyaku/1015342/1025068/1037585/1042322.html",
+  "published": "2026-12-04",
+  "summary": "",
+  "pdf_only": false,
+  "rank": "A",
+  "days_left": 13,
+  "warn_staff": false,
+  "judge_failed": false,
+  "verdict": {
+   "category": "it",
+   "amount_jpy": 4400000,
+   "amount_known": true,
+   "deadline": "2026-12-18",
+   "deadline_known": true,
+   "method": "プロポーザル",
+   "qualification_needed": true,
+   "region_limit": "県内",
+   "experience_required": true,
+   "security_cert_required": false,
+   "staff_required": 0,
+   "automation_potential": "mid",
+   "reason": "離島町村の業務効率化・DX検討支援案件。予算440万円で得意分野に対応。",
+   "id": "s1",
+   "relevant": true
+  },
+  "judged_at": "2026-12-05T02:12+09:00"
  }
 ]
