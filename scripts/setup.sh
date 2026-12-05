@@ -4,7 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-REPO="jibunroom/nyusatsu-watch"
+REPO="ysota0820/nyusatsu-watch"
 
 # --- 1. .env を読む ---
 if [ ! -f .env ]; then
